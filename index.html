@@ -2,14 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Charles' portfolio — cybersecurity, projects, and a few things I've worked on." />
   <title>charles' portfolio</title>
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <script src="script.js" defer></script>
 </head>
@@ -144,7 +143,7 @@
       <h2>projects</h2>
       <div class="project-list">
         <article class="project">
-          <a class="project-image-wrap" href="assets/images/hobbyconnect.png" target="_blank" aria-label="Open HobbyConnect screenshot">
+          <a class="project-image-wrap" href="assets/images/hobbyconnect.png" target="_blank" rel="noopener noreferrer" aria-label="Open HobbyConnect screenshot">
             <img src="assets/images/hobbyconnect.png" alt="HobbyConnect web application homepage" class="project-image" loading="lazy" />
           </a>
           <div class="project-copy">
@@ -155,7 +154,7 @@
         </article>
 
         <article class="project">
-          <a class="project-image-wrap" href="assets/images/potatovm.png" target="_blank" aria-label="Open Potato VM screenshot">
+          <a class="project-image-wrap" href="assets/images/potatovm.png" target="_blank" rel="noopener noreferrer" aria-label="Open Potato VM screenshot">
             <img src="assets/images/potatovm.png" alt="Potato vulnerable virtual machine running in VMware" class="project-image" loading="lazy" />
           </a>
           <div class="project-copy">
